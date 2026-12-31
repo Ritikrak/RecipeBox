@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341624037508",
+    "project_id": "recipebox-70217",
+    "storage_bucket": "recipebox-70217.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341624037508:android:6cafd8c0bd1d571e87e2d1",
+        "android_client_info": {
+          "package_name": "com.example.recipebox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm7bP1URo6qSLsEQl9KZbUN6fqrg-PeV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
